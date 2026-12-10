@@ -2,9 +2,8 @@ import React, {useEffect, useMemo, useState} from 'react';
 import {Alert, Pressable, SafeAreaView, ScrollView, StatusBar, StyleSheet, Text, View} from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import {StatusBar as ExpoStatusBar} from 'expo-status-bar';
-import {PROVINCES} from './src/data/provinces';
-import {CROPS, EMPTY_PLOT, initialState, SaveState} from './src/game/game';
-
+import {PROVINCES} from './provinces';
+import {CROPS, EMPTY_PLOT, initialState, SaveState} from './game';
 const SAVE_KEY = 'glp-save-v1';
 const money = (n:number) => `${n.toLocaleString('fa-IR')} سکه`;
 
