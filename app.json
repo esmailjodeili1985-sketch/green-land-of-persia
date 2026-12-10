@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "سرزمین سبز ایران",
+    "slug": "green-land-of-persia",
+    "version": "0.1.0",
+    "orientation": "landscape",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.greenlandofpersia.game",
+      "versionCode": 1
+    }
+  }
+}

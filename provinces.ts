@@ -1,0 +1,36 @@
+export type Province = { id: string; name: string; climate: string; crops: string[]; neighbors: string[] };
+
+// Adjacency is a starter dataset and should be verified against an authoritative GIS boundary dataset before release.
+export const PROVINCES: Province[] = [
+ {id:'ardabil',name:'اردبیل',climate:'کوهستانی و سرد',crops:['سیب‌زمینی','گندم','عدس'],neighbors:['azarbaijan-east','azarbaijan-west','zanjan','gilan']},
+ {id:'azarbaijan-east',name:'آذربایجان شرقی',climate:'کوهستانی و نیمه‌خشک',crops:['سیب','گردو','گندم'],neighbors:['azarbaijan-west','ardabil','zanjan']},
+ {id:'azarbaijan-west',name:'آذربایجان غربی',climate:'کوهستانی و معتدل',crops:['سیب','انگور','چغندر قند'],neighbors:['azarbaijan-east','ardabil','zanjan','kurdistan']},
+ {id:'isfahan',name:'اصفهان',climate:'خشک و نیمه‌خشک',crops:['زعفران','انار','گل محمدی'],neighbors:['markazi','qom','semnan','yazd','kerman','fars','kohgiluyeh','chaharmahal']},
+ {id:'alborz',name:'البرز',climate:'معتدل کوهپایه‌ای',crops:['گندم','هلو','گردو'],neighbors:['tehran','mazandaran','qazvin','markazi']},
+ {id:'ilam',name:'ایلام',climate:'کوهستانی و گرم',crops:['گندم','جو','زیتون'],neighbors:['kermanshah','lorestan','khuzestan']},
+ {id:'bushehr',name:'بوشهر',climate:'گرم و ساحلی',crops:['خرما','گوجه‌فرنگی','صیفی‌جات'],neighbors:['khuzestan','kohgiluyeh','fars','hormozgan']},
+ {id:'tehran',name:'تهران',climate:'نیمه‌خشک',crops:['گندم','انار','سبزیجات'],neighbors:['mazandaran','semnan','qom','markazi','alborz']},
+ {id:'chaharmahal',name:'چهارمحال و بختیاری',climate:'کوهستانی',crops:['بادام','گردو','سیب‌زمینی'],neighbors:['isfahan','kohgiluyeh','khuzestan','lorestan']},
+ {id:'south-khorasan',name:'خراسان جنوبی',climate:'خشک و گرم',crops:['زرشک','زعفران','عناب'],neighbors:['razavi-khorasan','yazd','kerman','sistan']},
+ {id:'razavi-khorasan',name:'خراسان رضوی',climate:'متنوع و نیمه‌خشک',crops:['زعفران','انگور','پسته'],neighbors:['north-khorasan','south-khorasan','semnan']},
+ {id:'north-khorasan',name:'خراسان شمالی',climate:'معتدل کوهستانی',crops:['انگور','گندم','چغندر قند'],neighbors:['razavi-khorasan','golestan','semnan']},
+ {id:'khuzestan',name:'خوزستان',climate:'گرم و جلگه‌ای',crops:['خرما','نیشکر','گندم'],neighbors:['ilam','lorestan','chaharmahal','kohgiluyeh','bushehr']},
+ {id:'zanjan',name:'زنجان',climate:'کوهستانی',crops:['زیتون','گندم','انگور'],neighbors:['azarbaijan-east','azarbaijan-west','ardabil','gilan','qazvin','kurdistan','hamadan']},
+ {id:'semnan',name:'سمنان',climate:'خشک و کویری',crops:['پسته','انار','خربزه'],neighbors:['tehran','qom','isfahan','razavi-khorasan','north-khorasan','mazandaran']},
+ {id:'sistan',name:'سیستان و بلوچستان',climate:'گرم و خشک',crops:['خرما','موز','انبه'],neighbors:['south-khorasan','kerman','hormozgan']},
+ {id:'fars',name:'فارس',climate:'متنوع؛ معتدل تا گرم',crops:['انجیر','انار','گندم'],neighbors:['isfahan','kohgiluyeh','bushehr','hormozgan','kerman','yazd']},
+ {id:'qazvin',name:'قزوین',climate:'معتدل و نیمه‌خشک',crops:['انگور','پسته','فندق'],neighbors:['alborz','gilan','zanjan','markazi','hamadan']},
+ {id:'qom',name:'قم',climate:'خشک و کویری',crops:['انار','پسته','گندم'],neighbors:['tehran','semnan','isfahan','markazi']},
+ {id:'kurdistan',name:'کردستان',climate:'کوهستانی و سرد',crops:['توت‌فرنگی','گندم','جو'],neighbors:['azarbaijan-west','zanjan','hamadan','kermanshah']},
+ {id:'kerman',name:'کرمان',climate:'خشک با ارتفاعات سرد',crops:['پسته','خرما','گردو'],neighbors:['isfahan','yazd','south-khorasan','sistan','hormozgan','fars']},
+ {id:'kermanshah',name:'کرمانشاه',climate:'کوهستانی و معتدل',crops:['گندم','ذرت','گردو'],neighbors:['kurdistan','hamadan','lorestan','ilam']},
+ {id:'kohgiluyeh',name:'کهگیلویه و بویراحمد',climate:'کوهستانی و گرم',crops:['گردو','مرکبات','گندم'],neighbors:['khuzestan','chaharmahal','isfahan','fars','bushehr']},
+ {id:'golestan',name:'گلستان',climate:'معتدل تا مرطوب',crops:['گندم','پنبه','سویا'],neighbors:['mazandaran','north-khorasan']},
+ {id:'gilan',name:'گیلان',climate:'مرطوب و خزری',crops:['برنج','چای','زیتون'],neighbors:['mazandaran','qazvin','zanjan','ardabil']},
+ {id:'lorestan',name:'لرستان',climate:'کوهستانی و معتدل',crops:['گندم','انار','گردو'],neighbors:['ilam','khuzestan','chaharmahal','hamadan','markazi','kermanshah']},
+ {id:'mazandaran',name:'مازندران',climate:'مرطوب خزری',crops:['مرکبات','برنج','کیوی'],neighbors:['gilan','golestan','semnan','tehran','alborz']},
+ {id:'markazi',name:'مرکزی',climate:'نیمه‌خشک و کوهپایه‌ای',crops:['انار','گل محمدی','گندم'],neighbors:['alborz','qazvin','hamadan','lorestan','isfahan','qom','tehran']},
+ {id:'hormozgan',name:'هرمزگان',climate:'گرم و ساحلی',crops:['خرما','انبه','لیموترش'],neighbors:['bushehr','fars','kerman','sistan']},
+ {id:'hamadan',name:'همدان',climate:'کوهستانی و سرد',crops:['سیب‌زمینی','انگور','گندم'],neighbors:['zanjan','qazvin','markazi','lorestan','kermanshah','kurdistan']},
+ {id:'yazd',name:'یزد',climate:'خشک و کویری',crops:['انار','پسته','زعفران'],neighbors:['isfahan','semnan','south-khorasan','kerman','fars']}
+];
